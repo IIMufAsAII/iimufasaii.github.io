@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <!-- Content Security Policy: tells the browser what this page may load.
+       Scripts and images only from this site, fonts only from Google Fonts, nothing else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <!-- Do not tell other sites which page a visitor came from when they click a link here. -->
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subhadeep Mondal | Cloud &amp; AI Automation Engineer</title>
+  <meta name="description" content="Subhadeep Mondal, Cloud & AI Automation Engineer in Kolkata. Python, Kubernetes, OpenShift, Ansible, Prometheus and AI agents.">
+  <meta property="og:title" content="Subhadeep Mondal | Cloud & AI Automation Engineer">
+  <meta property="og:description" content="Deploying, automating and operating containerized workloads on OpenShift, Kubernetes and OpenStack at enterprise scale.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='43' font-family='monospace' font-size='30' font-weight='700' text-anchor='middle' fill='%235eead4'%3ESM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Applies the saved theme before first paint so the page never flashes the wrong colours. -->
+  <script src="theme.js"></script>
+</head>
+<body>
+  <!-- Network mesh with travelling packets, drawn by script.js. Hidden from screen readers. -->
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Top bar styled like a tmux window list: [session] 0:window 1:window ... -->
+  <header class="tmux">
+    <a class="session" href="#top">[subhadeep]</a>
+    <nav id="navLinks" class="windows" aria-label="Primary">
+      <a href="#top"><span class="idx">0:</span>home</a>
+      <a href="#about"><span class="idx">1:</span>about</a>
+      <a href="#experience"><span class="idx">2:</span>experience</a>
+      <a href="#projects"><span class="idx">3:</span>projects</a>
+      <a href="#skills"><span class="idx">4:</span>skills</a>
+      <a href="#certifications"><span class="idx">5:</span>certs</a>
+      <a href="#contact"><span class="idx">6:</span>contact</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Switch colour theme" title="Switch colour theme">
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow"><span class="dot"></span> Kolkata, India · Integration Engineer at Ericsson</p>
+          <h1>Subhadeep<br>Mondal</h1>
+          <p class="role">Cloud &amp; AI Automation Engineer</p>
+          <p class="lede">
+            I deploy, automate and operate highly available containerized workloads on
+            Red Hat OpenShift, Kubernetes and OpenStack, and build Python tooling and AI agents
+            that take the manual work out of running them.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Get in touch</a>
+            <a class="btn ghost" href="#experience">See my work</a>
+          </div>
+        </div>
+
+        <!-- The traceroute output doubles as the site map: every hop line is a link. -->
+        <div class="terminal">
+          <div class="term-bar">
+            <span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>
+            <span class="term-title">subhadeep@cloud: ~</span>
+          </div>
+          <div class="term-body" id="trace">
+            <p class="tr"><span class="c-prompt">$</span> traceroute subhadeep.mondal</p>
+            <p class="tr c-dim">traceroute to subhadeep.mondal, 6 hops max</p>
+            <a class="tr hopline" href="#about"><span class="n">1</span><span class="h">about</span><span class="d">who I am</span></a>
+            <a class="tr hopline" href="#experience"><span class="n">2</span><span class="h">experience</span><span class="d">Ericsson · 4+ years</span></a>
+            <a class="tr hopline" href="#projects"><span class="n">3</span><span class="h">projects</span><span class="d">home lab and AI</span></a>
+            <a class="tr hopline" href="#skills"><span class="n">4</span><span class="h">skills</span><span class="d">the stack</span></a>
+            <a class="tr hopline" href="#certifications"><span class="n">5</span><span class="h">certifications</span><span class="d">Azure · AWS · Ericsson</span></a>
+            <a class="tr hopline" href="#contact"><span class="n">6</span><span class="h">contact</span><span class="d">say hello</span></a>
+            <p class="tr"><span class="c-ok">route ready.</span> scroll to follow the packet<span class="cursor"></span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROUTE: the rail on the left carries a packet that follows the scroll position.
+         Each section below is a hop that comes online when the packet reaches it. -->
+    <div class="wrap">
+      <div class="route" id="route">
+        <div class="rail" aria-hidden="true"><div class="rail-fill"></div><div class="packet"></div></div>
+
+        <!-- HOP 1: ABOUT -->
+        <section class="hop" id="about" data-name="about">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 01</span><span class="hop-host">about.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>About</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- Server rack uploading to a cloud -->
+              <rect class="panel" x="8" y="12" width="44" height="40" rx="5"/>
+              <path class="s" d="M8 25h44M8 39h44"/>
+              <circle class="f blink" cx="16" cy="18.5" r="2"/>
+              <circle class="f blink d1" cx="16" cy="32" r="2"/>
+              <circle class="f blink d2" cx="16" cy="45.5" r="2"/>
+              <path class="s flow" d="M58 32H156"/>
+              <g class="bob">
+                <path class="panel" d="M168 50h46a12 12 0 0 0 2-23.8a18 18 0 0 0-34-5a14.5 14.5 0 0 0-14 28.8z"/>
+                <path class="s" d="M192 44V30m-6 6l6-6l6 6"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="about-grid">
+            <div class="pane prose reveal">
+              <p>
+                I'm a Python-specialized Cloud and AI Automation Engineer with 4+ years of experience
+                running scalable, highly available containerized workloads at enterprise scale.
+              </p>
+              <p>
+                Today I lead cloud integration of 70+ workloads across 35+ distributed sites for
+                India's leading telecom provider, using Python-driven workflow automation with
+                Ansible, Bash and REST APIs that has eliminated hundreds of hours of manual work.
+              </p>
+              <p>
+                I also designed a GPT-powered AI agent, built on prompt engineering and multi-LLM
+                agentic workflows, for automated lifecycle tracking and predictive health monitoring,
+                as a core contributor to Ericsson's AI automation tooling and Innovation Cell.
+              </p>
+            </div>
+
+            <!-- Metric tiles in the style of a monitoring dashboard. Numbers count up when scrolled into view. -->
+            <div class="metrics reveal">
+              <div class="pane metric">
+                <span class="cap">workloads_deployed</span>
+                <strong><span data-count="70">70</span>+</strong>
+                <span class="bar"><i style="--v:88%"></i></span>
+                <span class="sub">containerized, highly available</span>
+              </div>
+              <div class="pane metric">
+                <span class="cap">sites_handed_over</span>
+                <strong><span data-count="35">35</span>+</strong>
+                <span class="bar"><i style="--v:70%"></i></span>
+                <span class="sub">distributed, zero downtime</span>
+              </div>
+              <div class="pane metric">
+                <span class="cap">deploy_success_rate</span>
+                <strong><span data-count="100">100</span>%</strong>
+                <span class="bar"><i style="--v:100%"></i></span>
+                <span class="sub">across all deployments</span>
+              </div>
+              <div class="pane metric">
+                <span class="cap">client_projects</span>
+                <strong><span data-count="10">10</span></strong>
+                <span class="bar"><i style="--v:55%"></i></span>
+                <span class="sub">7 clients in 5 countries</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOP 2: EXPERIENCE -->
+        <section class="hop" id="experience" data-name="experience">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 02</span><span class="hop-host">experience.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>Experience</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- Deployment pipeline: a job moves through four stages -->
+              <path class="s dim" d="M30 24H210"/>
+              <circle class="stage" cx="30" cy="24" r="9"/>
+              <circle class="stage d1s" cx="90" cy="24" r="9"/>
+              <circle class="stage d2s" cx="150" cy="24" r="9"/>
+              <circle class="stage d3s" cx="210" cy="24" r="9"/>
+              <circle class="pk packet-dot" cx="30" cy="24" r="3.5"/>
+              <text x="30" y="50">plan</text>
+              <text x="90" y="50">build</text>
+              <text x="150" y="50">test</text>
+              <text x="210" y="50">deploy</text>
+            </svg>
+          </div>
+
+          <div class="pane employer reveal">
+            <div>
+              <span class="cap">employer</span>
+              <h3>Ericsson India Global Services Pvt. Ltd.</h3>
+              <p class="muted">Kolkata, India</p>
+            </div>
+            <ol class="ladder">
+              <li><span>Integration Engineer</span><time>May 2026 – Present</time></li>
+              <li><span>Associate Engineer Trainee</span><time>Nov 2022 – May 2026</time></li>
+              <li><span>Intern</span><time>May 2022 – Oct 2022</time></li>
+            </ol>
+          </div>
+
+          <article class="pane job reveal">
+            <header>
+              <div>
+                <h3>Cloud Deployment &amp; Automation Lead</h3>
+                <p class="client">India's Leading Telecom Provider</p>
+              </div>
+              <time>Aug 2025 – Present</time>
+            </header>
+            <ul class="tags">
+              <li>Red Hat OpenShift</li><li>Kubernetes</li><li>Helm</li><li>Python</li>
+              <li>Ansible</li><li>Bash</li><li>GPT APIs</li><li>AI Agents</li>
+            </ul>
+            <ul class="bullets two">
+              <li>Deployed <b>70+ highly available containerized workloads across 35+ sites</b> on OpenShift with <b>100% success</b>.</li>
+              <li>Built <b>5+ Python and Ansible workflow automation tools</b> in Git, saving <b>hundreds of hours</b> of manual effort.</li>
+              <li>Designed an <b>AI agent on an enterprise LLM platform</b> with prompt engineering, agentic workflows and GPT APIs.</li>
+              <li>Architected an <b>automated monitoring framework</b> for real-time cluster health telemetry across 35+ sites.</li>
+              <li>Delivered <b>zero-downtime cloud handover for 35+ sites</b> with CIQ and network design documentation.</li>
+              <li>Ran <b>scalable Helm-based deployments and upgrades</b> using Kubernetes-native operational practices.</li>
+              <li>Led <b>FAT/FCT acceptance testing</b> on containerized OpenShift clusters before production go-live.</li>
+              <li>Contributed to the <b>Ericsson Innovation Cell</b> on cloud-native automation and AI-driven operations.</li>
+            </ul>
+          </article>
+
+          <article class="pane job reveal">
+            <header>
+              <div>
+                <h3>Cloud-Native Test Automation Engineer</h3>
+                <p class="client">European Tier-1 Operators</p>
+              </div>
+              <time>Apr 2023 – Jun 2025</time>
+            </header>
+            <ul class="tags">
+              <li>Kubernetes</li><li>Containerized Test Automation Framework</li><li>RHEL</li><li>Multus</li><li>YANG</li>
+            </ul>
+            <ul class="bullets two">
+              <li>Delivered <b>10 projects for 7 enterprise clients across 5 European countries</b>.</li>
+              <li>Designed and deployed <b>containerized test automation platforms</b> for functional and load testing.</li>
+              <li>Architected <b>Kubernetes networking with Multus NADs</b> for a large-scale load-testing environment.</li>
+              <li>Led <b>multi-release framework upgrades</b> and <b>RHEL patching</b> on production-grade servers.</li>
+              <li>Executed <b>automated 5G roaming test suites with zero execution errors</b>.</li>
+              <li>Migrated legacy CLI configurations to <b>YANG model-driven configuration</b>.</li>
+              <li>Owned <b>solution design, risk assessment, log analysis and root cause analysis</b> for client delivery.</li>
+            </ul>
+          </article>
+
+          <article class="pane job reveal">
+            <header>
+              <div>
+                <h3>Cloud Infrastructure Engineer</h3>
+                <p class="client">Ericsson SDU Lab</p>
+              </div>
+              <time>May 2022 – Mar 2023</time>
+            </header>
+            <ul class="tags">
+              <li>OpenStack</li><li>Virtualization</li><li>Linux</li><li>YAML</li>
+            </ul>
+            <ul class="bullets two">
+              <li>Deployed <b>virtualized workload stacks on OpenStack</b> using LLD, YAML configs and standard runbooks.</li>
+              <li>Integrated a <b>test automation platform</b> with multiple systems to validate end-to-end service flows.</li>
+            </ul>
+          </article>
+        </section>
+
+        <!-- HOP 3: PROJECTS -->
+        <section class="hop" id="projects" data-name="projects">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 03</span><span class="hop-host">projects.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>Projects</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- Home network: router in the middle, traffic flowing to four devices -->
+              <path class="s flow" d="M120 32L34 14"/>
+              <path class="s flow rev" d="M120 32L34 50"/>
+              <path class="s flow rev" d="M120 32L206 14"/>
+              <path class="s flow" d="M120 32L206 50"/>
+              <circle class="panel pulse" cx="34" cy="14" r="7"/>
+              <circle class="panel pulse d1" cx="34" cy="50" r="7"/>
+              <circle class="panel pulse d2" cx="206" cy="14" r="7"/>
+              <circle class="panel pulse d3" cx="206" cy="50" r="7"/>
+              <rect class="panel" x="104" y="21" width="32" height="22" rx="4"/>
+              <circle class="f blink" cx="112" cy="32" r="1.8"/>
+              <circle class="f blink d1" cx="120" cy="32" r="1.8"/>
+              <circle class="f blink d2" cx="128" cy="32" r="1.8"/>
+            </svg>
+          </div>
+          <p class="section-intro">Things I build and run on my own time, mostly on my home lab.</p>
+
+          <div class="grid2">
+            <article class="pane reveal">
+              <span class="cap">ai · automation</span>
+              <h3>AI Automation &amp; LLM Projects</h3>
+              <ul class="tags">
+                <li>n8n</li><li>Gemini API</li><li>Discord</li><li>Qwen</li><li>Python</li>
+              </ul>
+              <ul class="bullets">
+                <li>Built an <b>n8n workflow</b> that scrapes leading news sites, processes them via the <b>Gemini API</b> and posts to <b>Discord</b>.</li>
+                <li>Ran and customized an <b>open-source LLM (Qwen, 9B parameters)</b> for personal AI automation projects.</li>
+              </ul>
+            </article>
+
+            <article class="pane reveal">
+              <span class="cap">network · security</span>
+              <h3>Zero Trust Home Network &amp; Secure Remote Access</h3>
+              <ul class="tags">
+                <li>OpenVPN</li><li>Tailscale</li><li>VLANs</li><li>Firewall</li><li>ACLs</li><li>MFA</li>
+              </ul>
+              <ul class="bullets">
+                <li>Architected a <b>Zero Trust home network</b> where every device and connection is explicitly authenticated and authorized.</li>
+                <li>Segmented the network with <b>separate VLANs</b> and <b>per-device firewall rules</b> for least-privilege access.</li>
+                <li>Deployed <b>OpenVPN</b> and a <b>Tailscale mesh VPN</b> for encrypted remote access, controlled by ACLs and MFA, with no internal services exposed to the internet.</li>
+              </ul>
+            </article>
+
+            <article class="pane reveal">
+              <span class="cap">dns · security</span>
+              <h3>DNS-Based Network Security Platform</h3>
+              <ul class="tags">
+                <li>Pi-hole</li><li>AdGuard Home</li><li>Docker</li><li>Raspberry Pi</li>
+              </ul>
+              <ul class="bullets">
+                <li>Built a self-hosted <b>DNS security layer with Pi-hole and AdGuard Home</b> in Docker on a Raspberry Pi, blocking malicious, tracking and ad domains network-wide.</li>
+                <li>Turned DNS into a central security control point that enforces filtering with no software on individual devices.</li>
+              </ul>
+            </article>
+
+            <article class="pane reveal">
+              <span class="cap">storage · self-hosted</span>
+              <h3>Self-Hosted Home Server &amp; Media Platform</h3>
+              <ul class="tags">
+                <li>TrueNAS</li><li>Plex</li><li>Docker</li>
+              </ul>
+              <ul class="bullets">
+                <li>Built a <b>dedicated home server running TrueNAS</b> as a centralized NAS for storage, data management and self-hosted services.</li>
+                <li>Hosted a <b>Plex media server</b> on it for streaming across devices, secured behind the Zero Trust network and VPN.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- HOP 4: SKILLS, laid out like the output of a "kubectl get" command -->
+        <section class="hop" id="skills" data-name="skills">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 04</span><span class="hop-host">skills.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>Skills</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- Automation gear scaling up pods one by one -->
+              <circle class="gear spin" cx="26" cy="32" r="13"/>
+              <circle class="panel" cx="26" cy="32" r="10"/>
+              <circle class="f" cx="26" cy="32" r="3"/>
+              <path class="s flow" d="M48 32H78"/>
+              <path class="panel pop" d="M96 21l9.5 5.5v11L96 43l-9.5-5.5v-11z"/>
+              <path class="panel pop p1" d="M126 21l9.5 5.5v11L126 43l-9.5-5.5v-11z"/>
+              <path class="panel pop p2" d="M156 21l9.5 5.5v11L156 43l-9.5-5.5v-11z"/>
+              <path class="panel pop p3" d="M186 21l9.5 5.5v11L186 43l-9.5-5.5v-11z"/>
+              <path class="panel pop p4" d="M216 21l9.5 5.5v11L216 43l-9.5-5.5v-11z"/>
+            </svg>
+          </div>
+
+          <div class="pane ktable reveal">
+            <p class="kcmd"><span class="c-prompt">$</span> kubectl get skills --all-namespaces</p>
+            <div class="krow khead"><span>NAMESPACE</span><span>RESOURCES</span></div>
+            <div class="krow">
+              <h3>automation-scripting</h3>
+              <ul class="tags">
+                <li>Python (Advanced)</li><li>Ansible</li><li>Bash/Shell</li><li>Infrastructure as Code</li>
+                <li>Workflow Automation</li><li>REST APIs</li><li>Git</li><li>Configuration Management</li>
+                <li>Automated Validation Frameworks</li><li>Test Automation</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>cloud-containers</h3>
+              <ul class="tags">
+                <li>Red Hat OpenShift</li><li>Kubernetes</li><li>Helm</li><li>Docker</li><li>OpenStack</li>
+                <li>Microsoft Azure</li><li>AWS (Serverless)</li><li>Containerized Microservices</li><li>Virtualization</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>ai-machine-learning</h3>
+              <ul class="tags">
+                <li>LLM Orchestration</li><li>Prompt Engineering</li><li>Agentic Workflows</li><li>OpenAI GPT APIs</li>
+                <li>LLMs (Qwen)</li><li>Gemini API</li><li>n8n</li><li>Web Scraping</li><li>AI Agents</li><li>AIOps</li>
+                <li>Predictive Health Monitoring</li><li>Machine Learning</li><li>Neural Networks</li><li>Azure AI</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>security-networking</h3>
+              <ul class="tags">
+                <li>Zero Trust Architecture</li><li>OpenVPN</li><li>Tailscale</li><li>Pi-hole</li><li>AdGuard Home</li>
+                <li>VLANs</li><li>Firewall Configuration</li><li>ACLs</li><li>MFA</li>
+                <li>Kubernetes Networking (Multus NADs)</li><li>IP Networking</li><li>Security Policies</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>observability-reliability</h3>
+              <ul class="tags">
+                <li>Prometheus</li><li>Grafana</li><li>High Availability</li><li>Real-Time Health Monitoring</li>
+                <li>Metrics &amp; Telemetry</li><li>Connectivity Validation</li><li>Log Analysis</li>
+                <li>Root Cause Analysis</li><li>Load &amp; Performance Testing</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>platform-systems</h3>
+              <ul class="tags">
+                <li>Linux (RHEL) Administration</li><li>Patch Management</li><li>TrueNAS</li><li>Raspberry Pi</li>
+                <li>Self-Hosted Infrastructure</li><li>YANG Model-Driven Configuration</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>programming-data</h3>
+              <ul class="tags">
+                <li>Python (Primary)</li><li>Java</li><li>C</li><li>SQL/MySQL</li><li>HTML</li><li>CSS</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>engineering-practices</h3>
+              <ul class="tags">
+                <li>Solution Architecture</li><li>Deployment &amp; Upgrade Planning</li><li>Acceptance Testing (FAT/FCT)</li>
+                <li>Technical Documentation (LLD, CIQ, Runbooks/MOPs)</li><li>Risk Assessment</li><li>Stakeholder Management</li>
+              </ul>
+            </div>
+            <div class="krow">
+              <h3>domain</h3>
+              <ul class="tags">
+                <li>Cloud-Native 4G/5G Core Networks (CNF/VNF)</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOP 5: CERTIFICATIONS -->
+        <section class="hop" id="certifications" data-name="certs">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 05</span><span class="hop-host">certs.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>Certifications</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- Credentials being verified: documents feed a shield that checks itself -->
+              <rect class="panel" x="22" y="18" width="30" height="28" rx="3"/>
+              <path class="s" d="M28 27h18M28 33h18M28 39h10"/>
+              <path class="s flow" d="M56 32H92"/>
+              <circle class="ring" cx="120" cy="32" r="20"/>
+              <circle class="ring d1s" cx="120" cy="32" r="20"/>
+              <path class="panel" d="M120 6l22 8v16c0 14-10 22-22 28c-12-6-22-14-22-28V14z"/>
+              <path class="s draw" d="M110 31l8 8l13-15"/>
+              <path class="s flow rev" d="M148 32H184"/>
+              <rect class="panel" x="188" y="18" width="30" height="28" rx="3"/>
+              <path class="s" d="M194 27h18M194 33h18M194 39h10"/>
+            </svg>
+          </div>
+
+          <div class="grid2">
+            <div class="pane cert reveal">
+              <span class="cap">issuer</span>
+              <h3>Microsoft</h3>
+              <ul><li>Azure Fundamentals (AZ-900)</li><li>Azure AI Fundamentals (AI-900)</li></ul>
+            </div>
+            <div class="pane cert reveal">
+              <span class="cap">issuer</span>
+              <h3>Amazon Web Services</h3>
+              <ul><li>AWS Fundamentals: Building Serverless Applications</li></ul>
+            </div>
+            <div class="pane cert reveal">
+              <span class="cap">issuer</span>
+              <h3>Ericsson BCSS · Cloud &amp; AI</h3>
+              <ul><li>Azure (Experienced)</li><li>Cloud Native (Experienced)</li><li>Cloud</li><li>Machine Learning</li><li>Automation</li></ul>
+            </div>
+            <div class="pane cert reveal">
+              <span class="cap">issuer</span>
+              <h3>Ericsson BCSS &amp; ETCP · Networking &amp; Security</h3>
+              <ul><li>ETCP Cloud Associate</li><li>ETCP IP Associate</li><li>ETCP 5GC Associate</li><li>BCSS 5G Security</li><li>BCSS 5G Core</li></ul>
+            </div>
+          </div>
+
+          <div class="pane edu reveal">
+            <span class="cap">education</span>
+            <h3>B.Tech, Computer Science and Engineering</h3>
+            <p class="muted">Narula Institute of Technology, Kolkata, India · 2022</p>
+          </div>
+        </section>
+
+        <!-- HOP 6: CONTACT (destination) -->
+        <section class="hop last" id="contact" data-name="contact">
+          <span class="hop-node" aria-hidden="true"></span>
+          <p class="hop-meta"><span class="hop-n">hop 06</span><span class="hop-host">contact.subhadeep</span><span class="hop-t">pending</span></p>
+          <div class="sec-head">
+            <h2>Contact</h2>
+            <svg class="sec-anim" viewBox="0 0 240 64" aria-hidden="true">
+              <!-- A message packet travelling between a laptop and a server -->
+              <rect class="panel" x="14" y="18" width="34" height="22" rx="3"/>
+              <path class="s" d="M8 46h46"/>
+              <path class="s dim dots" d="M60 32H184"/>
+              <g class="ping">
+                <rect class="panel" x="60" y="26" width="16" height="12" rx="2"/>
+                <path class="s" d="M60 27l8 6l8-6"/>
+              </g>
+              <rect class="panel" x="192" y="14" width="34" height="36" rx="4"/>
+              <path class="s" d="M192 26h34M192 38h34"/>
+              <circle class="f blink" cx="199" cy="20" r="1.8"/>
+              <circle class="f blink d1" cx="199" cy="32" r="1.8"/>
+              <circle class="f blink d2" cx="199" cy="44" r="1.8"/>
+            </svg>
+          </div>
+
+          <div class="pane contact reveal">
+            <p class="kcmd"><span class="c-prompt">$</span> echo "destination reached"</p>
+            <p class="lede">Open to conversations about cloud, DevOps, automation and AI engineering roles.</p>
+            <div class="cta">
+              <!-- The address is stored in two pieces and joined by script.js, so simple
+                   spam bots that scan page source for "name@domain" do not find it. -->
+              <a class="btn primary" id="mailBtn" href="#contact" data-u="msubhadeep555" data-d="gmail.com">Email me</a>
+              <a class="btn ghost" href="https://www.linkedin.com/in/subhadeep-mondal-8b7458216/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Subhadeep Mondal</span>
+      <span class="muted">Kolkata, West Bengal, India</span>
+    </div>
+  </footer>
+
+  <!-- Bottom status line (decorative, so hidden from screen readers): current hop, uptime, scroll progress. -->
+  <div class="statusline" aria-hidden="true">
+    <span class="sl-on"><i></i>online</span>
+    <span id="slHop">hop 0/6 · home</span>
+    <span class="sl-up">career uptime <b id="uptime">4y 6m</b></span>
+    <span class="sl-hint">keys 1-6 jump · click anywhere to ping</span>
+    <span class="sl-prog"><span class="sl-bar"><i id="slBar"></i></span><b id="slPct">0%</b></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
