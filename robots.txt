@@ -1,0 +1,11 @@
+# ============================================================
+# CHANGELOG
+# ------------------------------------------------------------
+# 2026-11-27 | Claude (Implementer) | ADD
+#   - Allow all crawlers and point them to the sitemap.
+#   - Why: site was not in Google; crawlers got a 404 here (Plan §1).
+# ============================================================
+User-agent: *
+Allow: /
+
+Sitemap: https://subhadeepmondal.com/sitemap.xml
